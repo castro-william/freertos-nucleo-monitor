@@ -1,0 +1,20 @@
+# Build output
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# STM32CubeIDE project files (keep .ioc and source)
+.metadata/
+.settings/
+*.launch
+
+# IDE
+.project
+.cproject
